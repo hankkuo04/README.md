@@ -2,6 +2,6 @@
 Born and live in Taipei, Taiwan, R.O.C 
 
 # Education
-Dept. Statistics & Information Science at FJU (2022/9~) \
+Dept. Statistics & Information Science at FJU (2022/9~)
 
 
